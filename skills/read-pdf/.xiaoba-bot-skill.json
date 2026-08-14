@@ -1,0 +1,8 @@
+{
+  "schema": "xiaoba.bot-skill-local.v1",
+  "localSkillId": "acaeb18a-1b34-4811-bd28-02dbfa2f01d0",
+  "origin": {
+    "skillId": "atridaisuki/read-pdf",
+    "version": "1.0.15"
+  }
+}

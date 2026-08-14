@@ -1,0 +1,8 @@
+{
+  "schema": "xiaoba.bot-skill-local.v1",
+  "localSkillId": "a32f75d2-786b-4b3a-af22-37724f5685e1",
+  "origin": {
+    "skillId": "atridaisuki/pdf-author-editor",
+    "version": "1.2.5"
+  }
+}
